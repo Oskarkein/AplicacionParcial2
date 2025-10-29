@@ -3,7 +3,7 @@
 
     <data>
         <import type="android.view.View"/>
-        <!-- paquete REAL según tu estructura -->
+        
         <variable
             name="vm"
             type="com.example.aplicacionparcial2.ui.theme.add.AddProductViewModel"/>
