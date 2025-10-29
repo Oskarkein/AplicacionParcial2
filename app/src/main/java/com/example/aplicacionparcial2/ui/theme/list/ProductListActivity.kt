@@ -5,7 +5,7 @@ import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.databinding.DataBindingUtil
 import androidx.lifecycle.Observer
-import androidx.recyclerview.widget.LinearLayoutManager   // 👈 IMPORTA ESTO
+import androidx.recyclerview.widget.LinearLayoutManager  
 import com.example.aplicacionparcial2.R
 import com.example.aplicacionparcial2.data.model.Product
 import com.example.aplicacionparcial2.databinding.ActivityProductListBinding
