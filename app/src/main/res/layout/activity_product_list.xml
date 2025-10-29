@@ -13,7 +13,7 @@
         android:layout_height="match_parent"
         android:padding="8dp">
 
-        <!-- Lista -->
+      
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/recyclerProducts"
             android:layout_width="0dp"
@@ -26,7 +26,6 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
-        <!-- Cargando -->
         <ProgressBar
             android:id="@+id/progressBar"
             android:layout_width="wrap_content"
@@ -37,7 +36,6 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
-        <!-- Vacío -->
         <TextView
             android:id="@+id/tvEmpty"
             android:layout_width="wrap_content"
